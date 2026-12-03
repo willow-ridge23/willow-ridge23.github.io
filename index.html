@@ -1,0 +1,1248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>北向影视_原创高清视频内容平台_影视创作者社区</title>
+<meta name="description" content="北向影视官方网站，专注原创高清视频与影视内容生态，汇聚专业创作者与多元题材，提供精品内容、行业观察与创作者社区服务。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Cpath d='M20 18l26 14-26 14z' fill='%23f5b301'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f172a;
+  --ink-2:#1e293b;
+  --paper:#f6f7f9;
+  --card:#ffffff;
+  --line:#e3e7ee;
+  --muted:#5b6678;
+  --acc:#e11d48;
+  --acc-2:#f5b301;
+  --blue:#1d4ed8;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,23,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:112px}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+p{margin:0 0 12px}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sticky-head{position:sticky;top:0;z-index:60}
+/* announcement */
+.notice{background:var(--ink);color:#e8edf7;font-size:13.5px;letter-spacing:.01em}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding:9px 0;flex-wrap:wrap}
+.notice .tag{background:var(--acc);color:#fff;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;letter-spacing:.08em}
+.notice .nitem{opacity:.92}
+.notice .nsep{opacity:.35}
+.notice .nmore{margin-left:auto;color:var(--acc-2);font-weight:600}
+/* header */
+header.site{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:22px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.02em}
+.brand .mark{width:36px;height:36px;border-radius:10px;background:var(--ink);display:grid;place-items:center}
+.brand small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:.22em}
+nav.main{margin-left:6px}
+nav.main ul{display:flex;gap:20px;font-size:14.5px;font-weight:600}
+nav.main a{color:var(--ink-2);padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover{color:var(--acc);border-color:var(--acc)}
+.search{margin-left:auto;position:relative;width:250px}
+.search input{width:100%;padding:9px 36px 9px 13px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;background:#fff;outline:none;transition:.2s}
+.search input:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(15,23,42,.08)}
+.search .ic{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--muted);pointer-events:none}
+.search .hint{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:8px;font-size:13px;display:none}
+.search .hint.show{display:block}
+.search .hint b{color:var(--acc)}
+.search .hint div{padding:6px 8px;border-radius:8px}
+.search .hint div:hover{background:var(--paper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:.2s;background:none;font-family:inherit}
+.btn-solid{background:var(--ink);color:#fff}
+.btn-solid:hover{background:var(--acc)}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-acc{background:var(--acc);color:#fff}
+.btn-acc:hover{filter:brightness(1.08)}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:16px;cursor:pointer}
+/* hero */
+.hero{padding:44px 0 34px;background:linear-gradient(180deg,#fff, var(--paper))}
+.hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:40px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.16em;color:var(--acc);text-transform:uppercase}
+.kicker::before{content:"";width:26px;height:2px;background:var(--acc)}
+h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.01em;margin:14px 0 16px;font-weight:900}
+h1 span{color:var(--acc)}
+.hero-lead{font-size:16.5px;color:var(--ink-2);max-width:38em}
+.hero-intro{font-size:14.5px;color:var(--muted);border-left:3px solid var(--acc-2);padding-left:14px;margin:16px 0 22px}
+.stats{display:flex;gap:26px;flex-wrap:wrap;margin:22px 0 26px}
+.stat b{display:block;font-size:26px;font-weight:900;letter-spacing:-.01em}
+.stat small{font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-visual{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-visual .cap{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(15,23,42,.78);color:#fff;padding:12px 14px;border-radius:12px;font-size:13px;backdrop-filter:blur(6px)}
+.hero-visual .cap b{display:block;font-size:15px;margin-bottom:2px}
+.hero-badge{position:absolute;top:16px;left:16px;background:var(--acc-2);color:var(--ink);font-size:12px;font-weight:800;padding:5px 11px;border-radius:999px;letter-spacing:.08em}
+/* section shell */
+section{padding:52px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(22px,2.6vw,30px);font-weight:900;letter-spacing:-.01em}
+.sec-head h2 em{font-style:normal;color:var(--acc)}
+.sec-head p{color:var(--muted);font-size:14px;max-width:56ch;margin:6px 0 0}
+.sec-tag{font-size:12px;font-weight:800;letter-spacing:.18em;color:var(--acc);display:block;margin-bottom:8px}
+/* focus module */
+.focus-grid{display:grid;grid-template-columns:5fr 5fr;gap:30px}
+.focus-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.25s;min-width:0}
+.focus-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,23,42,.14)}
+.focus-card figure{margin:0;position:relative;aspect-ratio:16/9;background:#dfe5ee;overflow:hidden}
+.focus-card figcaption{position:absolute;left:0;bottom:0;right:0;padding:26px 16px 12px;background:linear-gradient(transparent,rgba(15,23,42,.84));color:#fff;font-size:13.5px;font-weight:600}
+.play{position:absolute;inset:0;display:grid;place-items:center}
+.play span{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.play span::after{content:"";width:0;height:0;border-left:16px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.focus-body{padding:18px 18px 20px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);align-items:center}
+.chip{background:#ffe9ee;color:var(--acc);font-weight:700;padding:2px 9px;border-radius:999px;font-size:12px}
+.chip.b{background:#e8efff;color:var(--blue)}
+.chip.g{background:#eaf6ec;color:#157347}
+.focus-body h3{font-size:19px;margin:10px 0 8px;font-weight:800}
+.focus-body p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.act-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:12px}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s;font-family:inherit;display:inline-flex;align-items:center;gap:5px}
+.act:hover{border-color:var(--ink);transform:translateY(-1px)}
+.act.on{background:#ffe9ee;border-color:#ffc2cf;color:var(--acc)}
+.act.saved{background:#fff7e0;border-color:#f6dd9a;color:#8a6100}
+.focus-list{display:flex;flex-direction:column;gap:16px;min-width:0}
+.list-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;transition:.2s;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}
+.list-item:hover{border-color:#c9d2e0;transform:translateX(3px)}
+.num{font-size:26px;font-weight:900;color:#c9d2e0;font-variant-numeric:tabular-nums;line-height:1}
+.list-item h3{font-size:15.5px;font-weight:800;margin-bottom:4px}
+.list-item p{font-size:13px;color:var(--muted);margin:0}
+.tagline{font-size:12px;color:var(--acc);font-weight:700;letter-spacing:.04em}
+/* video grid */
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.22s;min-width:0}
+.vcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.vthumb{aspect-ratio:16/9;position:relative;overflow:hidden;background:#e6ebf3}
+.vthumb .dur{position:absolute;right:10px;bottom:10px;background:rgba(15,23,42,.82);color:#fff;font-size:11.5px;padding:2px 8px;border-radius:6px}
+.vbody{padding:15px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vbody h3{font-size:15.5px;font-weight:800}
+.vbody .desc{font-size:13px;color:var(--muted);margin:0;flex:1}
+.vmeta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.vmeta .dot{opacity:.4}
+.vfoot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:10px}
+.avatar{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;flex:none}
+.vfoot .avatar{width:22px;height:22px;font-size:11px}
+/* topic strip */
+.topics{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.topic{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;font-size:13px;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;font-family:inherit}
+.topic:hover{border-color:var(--ink)}
+.topic.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* creators */
+.creator-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.creator{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;transition:.22s;min-width:0}
+.creator:hover{border-color:#c9d2e0;box-shadow:var(--shadow)}
+.ca{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:24px;font-weight:900;color:#fff}
+.creator h3{font-size:16.5px;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.creator h3 .mini{font-size:11px;background:var(--ink);color:#fff;padding:1px 7px;border-radius:6px;font-weight:700}
+.creator .field{font-size:12.5px;color:var(--acc);font-weight:700;margin-bottom:6px}
+.creator p{font-size:13px;color:var(--muted);margin:0 0 10px}
+.creator .nums{display:flex;gap:18px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.creator .nums b{color:var(--ink);font-size:14px}
+.linkmore{font-size:12.5px;font-weight:700;color:var(--acc);cursor:pointer;background:none;border:none;padding:0;font-family:inherit}
+/* topics / program */
+.program{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.program-grid{display:grid;grid-template-columns:4fr 6fr}
+.program-visual{background:var(--ink);color:#fff;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-width:0}
+.program-visual h3{font-size:23px;font-weight:900}
+.program-visual p{font-size:13.5px;color:#b9c4d8;margin:0}
+.status{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;background:rgba(245,179,1,.16);color:var(--acc-2);padding:5px 12px;border-radius:999px;align-self:flex-start}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--acc-2);display:block}
+.program-list{padding:8px 26px}
+.pl-item{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
+.pl-item:last-child{border-bottom:none}
+.pl-no{font-size:13px;font-weight:900;color:var(--acc);flex:none;width:30px;padding-top:2px}
+.pl-item h4{font-size:15px;font-weight:800;margin-bottom:3px}
+.pl-item p{font-size:13px;color:var(--muted);margin:0}
+/* comments */
+.comment-wrap{display:grid;grid-template-columns:4fr 6fr;gap:30px;align-items:start}
+.score{background:var(--ink);color:#fff;border-radius:var(--radius);padding:26px;text-align:center}
+.score .big{font-size:52px;font-weight:900;line-height:1;letter-spacing:-.02em}
+.score .stars{color:var(--acc-2);font-size:18px;letter-spacing:3px;margin:8px 0}
+.score p{font-size:12.5px;color:#aeb9cc;margin:0}
+.score .barline{margin-top:18px;text-align:left;font-size:12.5px;color:#c7d1e2}
+.barline div{display:flex;justify-content:space-between;margin-bottom:6px}
+.bar{height:5px;background:rgba(255,255,255,.15);border-radius:99px;overflow:hidden;margin-bottom:10px}
+.bar i{display:block;height:100%;background:var(--acc-2)}
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cm{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.cm .top{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.cm .top .avatar{width:32px;height:32px;font-size:13px}
+.cm .top b{font-size:13.5px}
+.cm .top small{color:var(--muted);font-size:11.5px}
+.cm p{font-size:13px;color:var(--ink-2);margin:0}
+.cm .cmfoot{font-size:11.5px;color:var(--muted);margin-top:8px}
+/* story / analysis */
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.story-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;min-width:0}
+.story-card h3{font-size:16px;font-weight:800;margin-bottom:8px}
+.story-card p{font-size:13.5px;color:var(--muted);margin:0}
+.story-card .no{font-size:12px;font-weight:900;color:var(--acc);letter-spacing:.1em;margin-bottom:10px;display:block}
+.analysis{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 32px;box-shadow:var(--shadow)}
+.analysis h3{font-size:18px;font-weight:800;margin:24px 0 8px}
+.analysis h3:first-child{margin-top:0}
+.analysis p{font-size:14px;color:var(--ink-2);margin-bottom:10px}
+.analysis .kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}
+.kv div{background:var(--paper);border-radius:10px;padding:14px;min-width:0}
+.kv b{display:block;font-size:22px;font-weight:900}
+.kv small{font-size:12px;color:var(--muted)}
+/* news & partners */
+.duo{display:grid;grid-template-columns:6fr 4fr;gap:30px;align-items:start}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:6px 24px}
+.news-item{display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.news-item:last-child{border-bottom:none}
+.news-item time{font-size:12px;font-weight:800;color:var(--acc);letter-spacing:.03em;padding-top:2px}
+.news-item h4{font-size:14.5px;font-weight:800;margin-bottom:3px}
+.news-item p{font-size:12.5px;color:var(--muted);margin:0}
+.partners{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.partners h3{font-size:16px;font-weight:800;margin-bottom:16px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pgrid span{background:var(--paper);border-radius:10px;padding:14px 10px;text-align:center;font-size:12.5px;font-weight:700;color:var(--ink-2);border:1px solid var(--line)}
+/* faq */
+.faq{display:grid;gap:12px;max-width:920px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 20px;transition:.2s}
+details[open]{border-color:#c9d2e0;box-shadow:var(--shadow)}
+summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:14.5px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:20px;color:var(--acc);font-weight:400;line-height:1}
+details[open] summary::after{content:"−"}
+details p{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+/* cta */
+.cta{background:var(--ink);color:#fff;border-radius:20px;padding:44px;display:grid;grid-template-columns:6fr 3fr;gap:30px;align-items:center}
+.cta h2{font-size:clamp(22px,3vw,32px);font-weight:900;margin-bottom:10px}
+.cta p{color:#b9c4d8;font-size:14px;margin:0}
+.cta .hero-actions{margin-top:0;justify-content:flex-end}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+.cta .btn-ghost:hover{border-color:#fff}
+.cta .btn-acc{background:var(--acc-2);color:var(--ink)}
+/* footer */
+footer{background:#0b1220;color:#aeb9cc;padding:50px 0 26px;margin-top:52px}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:34px}
+footer h4{color:#fff;font-size:14px;font-weight:800;margin-bottom:14px;letter-spacing:.04em}
+footer p{font-size:13px;margin:0 0 8px}
+footer ul li{font-size:13px;margin-bottom:8px}
+footer ul a:hover{color:#fff}
+.fnote{border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#7c8799}
+/* toast */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:11px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back top */
+#toTop{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;border:none;cursor:pointer;font-size:16px;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:var(--shadow)}
+#toTop.show{opacity:1;pointer-events:auto}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;place-items:center;z-index:130;padding:20px}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative}
+.modal-box h3{font-size:18px;font-weight:900;margin-bottom:10px}
+.modal-box p{font-size:13.5px;color:var(--muted)}
+.modal-box .close{position:absolute;right:14px;top:10px;background:none;border:none;font-size:22px;color:var(--muted);cursor:pointer}
+.modal-box input,.modal-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13.5px;font-family:inherit;margin-bottom:10px;outline:none}
+.modal-box input:focus,.modal-box textarea:focus{border-color:var(--ink)}
+/* responsive */
+@media(max-width:980px){
+  .hero-grid,.focus-grid,.program-grid,.comment-wrap,.duo,.cta{grid-template-columns:1fr}
+  .vgrid,.story{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .cta .hero-actions{justify-content:flex-start}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:10px 20px}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main a{display:block;padding:11px 0;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:block}
+  .search{width:180px}
+  header.site .hbar{position:relative;flex-wrap:wrap}
+}
+@media(max-width:640px){
+  .vgrid,.story,.creator-grid,.comments,.analysis .kv,.pgrid{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .search{order:3;width:100%;margin-top:10px}
+  .modal-box{padding:20px}
+  .notice .nmore{display:none}
+  .hero{padding-top:30px}
+  section{padding:38px 0}
+  .analysis{padding:22px}
+  .cta{padding:28px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-head">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="nitem">「城市夜行录」第二季新增 6 集，12 月 3 日 20:00 上线</span>
+      <span class="nsep">/</span>
+      <span class="nitem">创作者扶持计划 2026 冬季批次开放报名</span>
+      <a class="nmore" href="#news">查看全部更新 →</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap hbar">
+      <a class="brand" href="#top">
+        <span class="mark">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z" fill="#f5b301"/></svg>
+        </span>
+        <span>北向影视<small>NORTHBOUND FILM</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航">☰</button>
+      <nav class="main" id="mainNav">
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#program">专题企划</a></li>
+          <li><a href="#creators">创作者</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="search">
+        <input id="searchInput" type="text" placeholder="搜索影片、专题或创作者" aria-label="站内搜索">
+        <span class="ic">⌕</span>
+        <div class="hint" id="searchHint"></div>
+      </div>
+      <button class="btn btn-solid" id="submitBtn" style="white-space:nowrap">投稿入口</button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">北向影视 · 官方网站</span>
+        <h1>北向影视<span>，</span>让每一段真实影像被看见</h1>
+        <p class="hero-lead">北向影视是一家专注原创高清视频内容的企业平台，深耕影视纪录、城市观察与人物访谈等垂直领域，为创作者搭建专业的内容生态与成长通道。</p>
+        <p class="hero-intro">作为持续运营的内容品牌，我们坚持以匠心打磨精品内容，以真实、温暖、有力量的故事连接观众与创作者，让优质影像在社区里长久生长。</p>
+        <div class="stats">
+          <div class="stat"><b>2,860+</b><small>原创精品内容</small></div>
+          <div class="stat"><b>1,240万</b><small>月度播放量</small></div>
+          <div class="stat"><b>386位</b><small>签约创作者</small></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-acc" href="#videos">观看精选视频</a>
+          <a class="btn btn-ghost" href="#creators">认识创作者</a>
+          <a class="btn btn-ghost" href="#analysis">了解品牌</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="hero-badge">本周主推 · 官方出品</span>
+        <svg viewBox="0 0 800 620" role="img" aria-label="北向影视首屏主视觉：夜色城市天台上的摄影师与远处灯光" style="width:100%;height:auto;display:block;aspect-ratio:8/6.2">
+          <defs>
+            <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#101a33"/>
+              <stop offset="0.55" stop-color="#233a66"/>
+              <stop offset="1" stop-color="#40507a"/>
+            </linearGradient>
+            <linearGradient id="bldg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0c1428"/>
+              <stop offset="1" stop-color="#1b2740"/>
+            </linearGradient>
+            <radialGradient id="glow" cx="0.7" cy="0.25" r="0.55">
+              <stop offset="0" stop-color="#f5b301" stop-opacity="0.55"/>
+              <stop offset="1" stop-color="#f5b301" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="800" height="620" fill="url(#skyA)"/>
+          <rect width="800" height="620" fill="url(#glow)"/>
+          <circle cx="596" cy="128" r="46" fill="#f7d574" opacity="0.9"/>
+          <circle cx="596" cy="128" r="70" fill="none" stroke="#f7d574" stroke-opacity="0.3" stroke-width="2"/>
+          <g fill="url(#bldg)">
+            <rect x="0" y="300" width="96" height="320"/>
+            <rect x="104" y="356" width="72" height="264"/>
+            <rect x="186" y="248" width="108" height="372"/>
+            <rect x="304" y="330" width="82" height="290"/>
+            <rect x="398" y="286" width="120" height="334"/>
+            <rect x="530" y="356" width="76" height="264"/>
+            <rect x="620" y="232" width="104" height="388"/>
+            <rect x="736" y="318" width="64" height="302"/>
+          </g>
+          <g fill="#f5b301" opacity="0.85">
+            <rect x="210" y="286" width="10" height="12"/><rect x="232" y="286" width="10" height="12"/>
+            <rect x="254" y="310" width="10" height="12"/><rect x="210" y="332" width="10" height="12"/>
+            <rect x="430" y="318" width="9" height="12"/><rect x="452" y="344" width="9" height="12"/>
+            <rect x="474" y="318" width="9" height="12"/><rect x="430" y="368" width="9" height="12"/>
+            <rect x="650" y="268" width="9" height="12"/><rect x="672" y="296" width="9" height="12"/>
+            <rect x="650" y="322" width="9" height="12"/><rect x="694" y="296" width="9" height="12"/>
+          </g>
+          <rect x="0" y="520" width="800" height="100" fill="#080e1c"/>
+          <g>
+            <circle cx="196" cy="430" r="17" fill="#f2d0a4"/>
+            <rect x="184" y="447" width="26" height="60" rx="10" fill="#e11d48"/>
+            <rect x="176" y="466" width="40" height="8" rx="4" fill="#0f172a"/>
+            <rect x="236" y="446" width="30" height="22" rx="4" fill="#22304d"/>
+            <circle cx="251" cy="457" r="7" fill="#8fb4ff"/>
+            <rect x="176" y="506" width="12" height="46" rx="5" fill="#16203a"/>
+            <rect x="200" y="506" width="12" height="46" rx="5" fill="#16203a"/>
+          </g>
+          <path d="M0 560 Q180 520 340 552 T800 534 V620 H0Z" fill="#0b1220"/>
+        </svg>
+        <div class="cap">
+          <b>城市夜行录 · 第二季</b>
+          摄影 / 剪辑：林向北 · 12 月 3 日 20:00 全网上线
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点内容 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">FOCUS · 焦点推荐</span>
+          <h2>北向影视<em>焦点内容</em>与本周推荐</h2>
+          <p>由官方编辑部从近 30 天新发布内容中遴选，兼顾故事质感、影像水准与社区口碑。</p>
+        </div>
+        <a class="btn btn-ghost" href="#videos">全部内容 →</a>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-card">
+          <figure>
+            <svg viewBox="0 0 640 360" role="img" aria-label="城市夜行录纪录片封面：雨夜街道霓虹与撑伞行人" style="width:100%;height:100%;aspect-ratio:16/9">
+              <defs>
+                <linearGradient id="f1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#1b2544"/><stop offset="1" stop-color="#3b2b52"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#f1)"/>
+              <g stroke="#f5b301" stroke-width="3" opacity="0.65">
+                <line x1="20" y1="42" x2="180" y2="42"/><line x1="20" y1="70" x2="120" y2="70"/>
+              </g>
+              <rect x="40" y="104" width="150" height="256" fill="#0d1526"/>
+              <rect x="210" y="150" width="120" height="210" fill="#101a30"/>
+              <rect x="350" y="120" width="170" height="240" fill="#0d1526"/>
+              <rect x="540" y="180" width="100" height="180" fill="#101a30"/>
+              <g fill="#f5b301" opacity="0.8">
+                <rect x="66" y="136" width="12" height="14"/><rect x="96" y="136" width="12" height="14"/>
+                <rect x="66" y="172" width="12" height="14"/><rect x="126" y="172" width="12" height="14"/>
+                <rect x="236" y="188" width="12" height="14"/><rect x="266" y="216" width="12" height="14"/>
+                <rect x="392" y="156" width="12" height="14"/><rect x="432" y="196" width="12" height="14"/>
+                <rect x="476" y="156" width="12" height="14"/><rect x="392" y="236" width="12" height="14"/>
+              </g>
+              <g stroke="#e11d48" stroke-width="2" opacity="0.7">
+                <line x1="0" y1="300" x2="640" y2="300"/>
+              </g>
+              <g>
+                <path d="M300 214c26 0 44 20 44 48v100h-88V262c0-28 18-48 44-48z" fill="#0b1220"/>
+                <circle cx="300" cy="196" r="22" fill="#f2d0a4"/>
+                <path d="M258 210h84" stroke="#0b1220" stroke-width="10" stroke-linecap="round"/>
+                <path d="M262 200q38-30 76 0" fill="none" stroke="#e11d48" stroke-width="14"/>
+              </g>
+              <g fill="#8fb4ff" opacity="0.5">
+                <circle cx="120" cy="330" r="3"/><circle cx="180" cy="340" r="2"/><circle cx="470" cy="336" r="3"/><circle cx="540" cy="346" r="2"/>
+              </g>
+            </svg>
+            <div class="play"><span></span></div>
+            <figcaption>纪录片 · 城市夜行录 第二季 · 官方出品</figcaption>
+          </figure>
+          <div class="focus-body">
+            <div class="meta"><span class="chip">深度纪录</span><span class="chip b">4K 高清</span><span>林向北 · 32.8万播放</span></div>
+            <h3>凌晨三点的城市：与夜班工作者一起走过 40 条街</h3>
+            <p>摄制组历时 11 个月跟拍夜间保洁、末班地铁司机与通宵书店店主，用不打光的真实镜头，记录北向影视眼中城市最柔软的一段时光。</p>
+            <div class="act-row">
+              <button class="act like" data-count="3286">♡ 点赞 <span>3286</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act cmt">💬 12</button>
+              <button class="act share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <article class="list-item">
+            <span class="num">01</span>
+            <div>
+              <div class="tagline">人物访谈 · 更新至第 3 集</div>
+              <h3>在县城开一家电影院：一位放映员 27 年的坚持</h3>
+              <p>来自创作者“沉野”的访谈纪录，谈胶片时代的落幕与数字放映的开场。</p>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="num">02</span>
+            <div>
+              <div class="tagline">创作幕后 · 拍摄手记</div>
+              <h3>一支短片怎样从 300 分钟素材剪成 6 分钟</h3>
+              <p>北向影视责任编辑拆解剪辑台上的取舍，附完整分镜与时间预算表。</p>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="num">03</span>
+            <div>
+              <div class="tagline">城市探索 · 在地文化</div>
+              <h3>沿着旧铁道走一天：记录城市边缘的 9 个生活切口</h3>
+              <p>从菜市场到修车摊，用三个镜头段落讲完一条正在消失的街道。</p>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="num">04</span>
+            <div>
+              <div class="tagline">短视频实验 · 比赛入围</div>
+              <h3>用手机拍出电影感：6 个镜头的创意挑战</h3>
+              <p>2026 冬季创意挑战赛入围作品合集，投票通道持续开放。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频精选 -->
+  <section id="videos" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">VIDEO · 热门视频流</span>
+          <h2>北向影视<em>视频精选</em>：本周值得看</h2>
+          <p>按专题标签筛选，点击即可查看片单。精选内容保持高清正版，支持收藏与分享。</p>
+        </div>
+        <span class="meta" style="font-size:12.5px;color:var(--muted)">第 12 周 · 编辑部更新</span>
+      </div>
+
+      <div class="topics" id="topicBar">
+        <button class="topic active" data-topic="all">全部</button>
+        <button class="topic" data-topic="纪录">深度纪录</button>
+        <button class="topic" data-topic="访谈">人物访谈</button>
+        <button class="topic" data-topic="教程">教程干货</button>
+        <button class="topic" data-topic="城市">城市探索</button>
+        <button class="topic" data-topic="幕后">创作幕后</button>
+      </div>
+
+      <div class="vgrid" id="videoGrid">
+        <article class="vcard" data-topic="纪录">
+          <div class="vthumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="纪录片封面：山顶日出与云海中的拍摄者剪影" style="width:100%;height:100%;aspect-ratio:16/9">
+              <defs><linearGradient id="v1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c66b"/><stop offset="1" stop-color="#e0603a"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#v1)"/>
+              <circle cx="360" cy="84" r="34" fill="#fff2c9"/>
+              <path d="M0 190 L110 118 L210 186 L298 132 L480 202 V270 H0Z" fill="#3c2b3a"/>
+              <path d="M0 222 L130 168 L250 220 L370 176 L480 226 V270 H0Z" fill="#201b2a"/>
+              <g fill="#12101c">
+                <rect x="222" y="150" width="8" height="32" rx="3"/>
+                <circle cx="226" cy="144" r="6"/>
+                <rect x="238" y="152" width="14" height="10" rx="2"/>
+              </g>
+            </svg>
+            <span class="dur">18:42</span>
+          </div>
+          <div class="vbody">
+            <h3>向山而行：在海拔 3200 米等一次日出</h3>
+            <p class="desc">凌晨四点的低温、结霜的镜头和最终那一分钟光，构成这支短片的全部。</p>
+            <div class="vmeta"><span>山野记录者</span><span class="dot">·</span><span>18.6万播放</span><span class="dot">·</span><span>2 天前</span></div>
+            <div class="vfoot">
+              <span class="avatar" style="background:#e11d48">山</span>
+              <button class="act like" data-count="1420">♡ <span>1420</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-topic="访谈">
+          <div class="vthumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="人物访谈封面：暖光房间内对坐交谈的两个人" style="width:100%;height:100%;aspect-ratio:16/9">
+              <rect width="480" height="270" fill="#2c2118"/>
+              <rect x="0" y="0" width="480" height="270" fill="#3a2b1e" opacity="0.6"/>
+              <rect x="40" y="40" width="120" height="150" rx="6" fill="#5c3f26"/>
+              <rect x="60" y="70" width="80" height="10" fill="#f5b301" opacity="0.8"/>
+              <rect x="60" y="96" width="60" height="8" fill="#f5b301" opacity="0.5"/>
+              <circle cx="330" cy="140" r="30" fill="#e8bd8e"/>
+              <rect x="300" y="176" width="60" height="94" rx="16" fill="#6b4a2c"/>
+              <circle cx="250" cy="152" r="26" fill="#dfae7c"/>
+              <rect x="224" y="184" width="52" height="86" rx="14" fill="#8a5f34"/>
+              <rect x="190" y="228" width="180" height="12" rx="6" fill="#241a12"/>
+            </svg>
+            <span class="dur">26:08</span>
+          </div>
+          <div class="vbody">
+            <h3>对话放映员老周：我想把最后一场放完</h3>
+            <p class="desc">从 1999 年的胶片机到 2026 年的数字放映厅，他记得每一个座位的磨损。</p>
+            <div class="vmeta"><span>沉野</span><span class="dot">·</span><span>9.2万播放</span><span class="dot">·</span><span>5 天前</span></div>
+            <div class="vfoot">
+              <span class="avatar" style="background:#1d4ed8">沉</span>
+              <button class="act like" data-count="986">♡ <span>986</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-topic="教程">
+          <div class="vthumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="剪辑教程封面：时间轴轨道与素材片段的抽象图形" style="width:100%;height:100%;aspect-ratio:16/9">
+              <rect width="480" height="270" fill="#0f1b2e"/>
+              <g>
+                <rect x="30" y="46" width="150" height="42" rx="6" fill="#1d4ed8"/>
+                <rect x="196" y="46" width="110" height="42" rx="6" fill="#3b6cf0" opacity="0.7"/>
+                <rect x="322" y="46" width="126" height="42" rx="6" fill="#1d4ed8" opacity="0.45"/>
+                <rect x="30" y="104" width="96" height="42" rx="6" fill="#e11d48"/>
+                <rect x="142" y="104" width="180" height="42" rx="6" fill="#ef5574" opacity="0.6"/>
+                <rect x="338" y="104" width="110" height="42" rx="6" fill="#e11d48" opacity="0.35"/>
+                <rect x="30" y="162" width="240" height="42" rx="6" fill="#f5b301"/>
+                <rect x="286" y="162" width="162" height="42" rx="6" fill="#f7cd63" opacity="0.45"/>
+              </g>
+              <line x1="256" y1="34" x2="256" y2="232" stroke="#8fb4ff" stroke-width="2" stroke-dasharray="5 5"/>
+              <circle cx="256" cy="24" r="7" fill="#8fb4ff"/>
+            </svg>
+            <span class="dur">12:35</span>
+          </div>
+          <div class="vbody">
+            <h3>剪辑干货：节奏感是剪出来的，不是拍出来的</h3>
+            <p class="desc">用三组同一素材做对照实验，讲清切点、留白与音乐对位的判断方法。</p>
+            <div class="vmeta"><span>北向影视编辑部</span><span class="dot">·</span><span>24.4万播放</span><span class="dot">·</span><span>1 周前</span></div>
+            <div class="vfoot">
+              <span class="avatar" style="background:#0f172a">编</span>
+              <button class="act like" data-count="2130">♡ <span>2130</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-topic="城市">
+          <div class="vthumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="城市探索封面：旧铁道与两侧低矮民居的无人机视角" style="width:100%;height:100%;aspect-ratio:16/9">
+              <rect width="480" height="270" fill="#c9d8c6"/>
+              <path d="M0 0 H480 V270 H0Z" fill="#b7cdb4"/>
+              <g stroke="#8fa78c" stroke-width="2">
+                <line x1="0" y1="210" x2="480" y2="120"/>
+                <line x1="0" y1="240" x2="480" y2="150"/>
+              </g>
+              <g stroke="#6c7d6a" stroke-width="6">
+                <line x1="0" y1="214" x2="480" y2="124"/>
+                <line x1="0" y1="236" x2="480" y2="146"/>
+              </g>
+              <g fill="#97a895">
+                <rect x="40" y="120" width="70" height="52" rx="3"/>
+                <rect x="130" y="96" width="90" height="58" rx="3"/>
+                <rect x="250" y="72" width="80" height="50" rx="3"/>
+                <rect x="350" y="46" width="96" height="56" rx="3"/>
+              </g>
+              <g fill="#7c4a33">
+                <rect x="40" y="172" width="70" height="26" rx="3"/>
+                <rect x="130" y="154" width="90" height="26" rx="3"/>
+                <rect x="250" y="122" width="80" height="24" rx="3"/>
+                <rect x="350" y="102" width="96" height="24" rx="3"/>
+              </g>
+              <circle cx="200" cy="60" r="16" fill="#f5e6b8" opacity="0.9"/>
+            </svg>
+            <span class="dur">15:20</span>
+          </div>
+          <div class="vbody">
+            <h3>废弃铁路线的一天：九个生活切口</h3>
+            <p class="desc">菜市场、修车摊、老理发店，城市边缘的日常以最慢的速度流动。</p>
+            <div class="vmeta"><span>南侧路口</span><span class="dot">·</span><span>11.7万播放</span><span class="dot">·</span><span>3 天前</span></div>
+            <div class="vfoot">
+              <span class="avatar" style="background:#0f766e">南</span>
+              <button class="act like" data-count="1105">♡ <span>1105</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-topic="幕后">
+          <div class="vthumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="创作幕后封面：摄影棚内的灯架与监视器" style="width:100%;height:100%;aspect-ratio:16/9">
+              <rect width="480" height="270" fill="#1a1a1f"/>
+              <rect x="0" y="0" width="480" height="270" fill="#26262e"/>
+              <g stroke="#3c3c48" stroke-width="3">
+                <line x1="80" y1="230" x2="120" y2="70"/>
+                <line x1="120" y1="70" x2="80" y2="60"/>
+              </g>
+              <rect x="60" y="52" width="52" height="34" rx="4" fill="#f5b301"/>
+              <circle cx="86" cy="69" r="10" fill="#fff5cf"/>
+              <rect x="200" y="120" width="150" height="94" rx="6" fill="#0f172a" stroke="#4c4c5c" stroke-width="3"/>
+              <rect x="214" y="134" width="122" height="66" rx="3" fill="#1d4ed8" opacity="0.6"/>
+              <rect x="240" y="214" width="70" height="10" rx="4" fill="#3c3c48"/>
+              <rect x="120" y="196" width="60" height="44" rx="4" fill="#12121a" stroke="#4c4c5c" stroke-width="2"/>
+              <path d="M330 62 L420 96 L330 130Z" fill="#e11d48" opacity="0.75"/>
+            </svg>
+            <span class="dur">09:54</span>
+          </div>
+          <div class="vbody">
+            <h3>300 分钟到 6 分钟：一支短片的剪台日记</h3>
+            <p class="desc">北向影视责任编辑打开工程文件，复盘三次推翻重剪的全部理由。</p>
+            <div class="vmeta"><span>北向影视编辑部</span><span class="dot">·</span><span>7.8万播放</span><span class="dot">·</span><span>4 天前</span></div>
+            <div class="vfoot">
+              <span class="avatar" style="background:#0f172a">编</span>
+              <button class="act like" data-count="742">♡ <span>742</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-topic="纪录">
+          <div class="vthumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="治愈纪录封面：雨窗前的书桌与一杯热茶" style="width:100%;height:100%;aspect-ratio:16/9">
+              <rect width="480" height="270" fill="#5a6472"/>
+              <rect x="0" y="0" width="480" height="270" fill="#6d7886"/>
+              <g stroke="#8b97a6" stroke-width="2" opacity="0.8">
+                <line x1="60" y1="0" x2="40" y2="270"/>
+                <line x1="160" y1="0" x2="150" y2="270"/>
+                <line x1="260" y1="0" x2="270" y2="270"/>
+                <line x1="380" y1="0" x2="400" y2="270"/>
+              </g>
+              <rect x="0" y="196" width="480" height="74" fill="#3f4652"/>
+              <rect x="150" y="170" width="120" height="18" rx="8" fill="#8a5f3c"/>
+              <path d="M186 132 h60 v34 a30 30 0 0 1 -60 0z" fill="#e9e2d4"/>
+              <path d="M246 140 q26 6 0 22" fill="none" stroke="#e9e2d4" stroke-width="7"/>
+              <g stroke="#cfd8e3" stroke-width="2" opacity="0.7">
+                <path d="M206 120 q6 -12 0 -22" fill="none"/>
+                <path d="M222 118 q6 -12 0 -20" fill="none"/>
+              </g>
+              <rect x="320" y="140" width="90" height="56" rx="4" fill="#3d2f28"/>
+              <rect x="330" y="150" width="70" height="6" fill="#f5b301" opacity="0.7"/>
+            </svg>
+            <span class="dur">21:16</span>
+          </div>
+          <div class="vbody">
+            <h3>雨天不出门：一个人的阳台电影计划</h3>
+            <p class="desc">把窗帘、台灯和一杯茶变成布景，六分钟讲一个安静的下午。</p>
+            <div class="vmeta"><span>周小满</span><span class="dot">·</span><span>14.3万播放</span><span class="dot">·</span><span>2 周前</span></div>
+            <div class="vfoot">
+              <span class="avatar" style="background:#b45309">周</span>
+              <button class="act like" data-count="1688">♡ <span>1688</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share">↗</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section id="program">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">PROGRAM · 专题企划</span>
+          <h2><em>北向影视</em>专题企划：正在发生的长期项目</h2>
+          <p>以季度为单位推进的品牌级内容企划，官方发布、持续更新，欢迎创作者投稿参与。</p>
+        </div>
+      </div>
+      <div class="program">
+        <div class="program-grid">
+          <div class="program-visual">
+            <div>
+              <span class="status"><i></i>更新中 · 本季 6/8 集</span>
+              <h3>城市夜行录 · 第二季</h3>
+              <p>北向影视年度重点纪录企划，聚焦夜间工作与城市光影。由 8 位创作者联合完成，全部素材取自真实场景。</p>
+            </div>
+            <svg viewBox="0 0 360 180" role="img" aria-label="城市夜行录专题标识：月亮与街道轮廓线" style="width:100%;height:auto;aspect-ratio:2/1">
+              <rect width="360" height="180" fill="#0b1220"/>
+              <circle cx="286" cy="48" r="26" fill="#f5b301"/>
+              <circle cx="276" cy="42" r="22" fill="#0b1220"/>
+              <path d="M0 148 H60 V110 H110 V132 H180 V96 H240 V124 H300 V142 H360" stroke="#f5b301" stroke-width="2" fill="none"/>
+              <path d="M0 160 H360" stroke="#e11d48" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="program-list">
+            <div class="pl-item">
+              <span class="pl-no">01</span>
+              <div><h4>凌晨三点的环卫车：一条街的苏醒过程</h4><p>跟拍 12 小时，用固定机位记录清扫、洒水与第一班公交进站。</p></div>
+            </div>
+            <div class="pl-item">
+              <span class="pl-no">02</span>
+              <div><h4>通宵书店的第三盏灯：读者与店主的一夜对话</h4><p>书架、热水壶与两小时的低声交谈，构成最安静的一集。</p></div>
+            </div>
+            <div class="pl-item">
+              <span class="pl-no">03</span>
+              <div><h4>末班地铁里的 27 分钟：陌生人之间的默契</h4><p>几乎没有对白的观察式纪录，配音由现场环境声完成。</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section id="creators" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">CREATORS · 创作者矩阵</span>
+          <h2>北向影视<em>创作者社区</em>：与专业作者同行</h2>
+          <p>签约与入驻创作者共同构成北向影视的内容生态，平台提供选题支持、设备借用与发行协助。</p>
+        </div>
+        <a class="btn btn-ghost" href="#submit">申请入驻 →</a>
+      </div>
+      <div class="creator-grid">
+        <article class="creator">
+          <span class="ca" style="background:#1b2544">林</span>
+          <div>
+            <h3>林向北 <span class="mini">官方签约</span></h3>
+            <div class="field">城市纪录 · 长片导演</div>
+            <p>专注夜间城市题材八年，习惯用手持长镜头保留现场呼吸感。主张纪录片不该美化，而应该足够诚实。曾参与北向影视多部年度企划。</p>
+            <div class="nums"><span><b>58</b> 作品</span><span><b>42.6万</b> 粉丝</span></div>
+            <button class="linkmore" data-author="林向北：城市纪录导演，擅长长时间跟拍与自然光摄影，代表作《城市夜行录》系列。">查看作者档案 →</button>
+          </div>
+        </article>
+        <article class="creator">
+          <span class="ca" style="background:#1d4ed8">沉</span>
+          <div>
+            <h3>沉野</h3>
+            <div class="field">人物访谈 · 口述史</div>
+            <p>做过五年记者，习惯先听再说。她的访谈几乎不打断对方，靠长时间对坐换取一句真话。作品多聚焦小城职业与家庭记忆，口碑稳定。</p>
+            <div class="nums"><span><b>41</b> 作品</span><span><b>28.1万</b> 粉丝</span></div>
+            <button class="linkmore" data-author="沉野：前记者，人物访谈创作者，擅长口述史与长对话剪辑，代表专题《放映员》系列。">查看作者档案 →</button>
+          </div>
+        </article>
+        <article class="creator">
+          <span class="ca" style="background:#0f766e">南</span>
+          <div>
+            <h3>南侧路口</h3>
+            <div class="field">城市探索 · 航拍</div>
+            <p>两兄弟组合，一人负责路线一人负责镜头。作品偏爱旧铁道、老厂区与菜市场，用航拍与地面镜头交叉叙述城市变化，画面有很强的在地感。</p>
+            <div class="nums"><span><b>33</b> 作品</span><span><b>19.4万</b> 粉丝</span></div>
+            <button class="linkmore" data-author="南侧路口：兄弟创作者组合，专注城市探索与航拍，擅长在地文化的影像记录。">查看作者档案 →</button>
+          </div>
+        </article>
+        <article class="creator">
+          <span class="ca" style="background:#b45309">周</span>
+          <div>
+            <h3>周小满</h3>
+            <div class="field">生活方式 · 治愈影像</div>
+            <p>把家当作片场，用窗帘、台灯和一杯茶完成整支短片。她的作品节奏慢、留白多，被观众称为“可以放在周末下午看的视频”。</p>
+            <div class="nums"><span><b>26</b> 作品</span><span><b>15.8万</b> 粉丝</span></div>
+            <button class="linkmore" data-author="周小满：生活方式影像创作者，擅长居家场景布光与治愈系叙事。">查看作者档案 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">BRAND · 品牌深度解析</span>
+          <h2>读懂<em>北向影视</em>：一家视频品牌的定位与路径</h2>
+          <p>关于品牌定位、内容标准与长期运营思路的系统说明，帮助创作者与企业快速了解我们。</p>
+        </div>
+      </div>
+      <div class="analysis">
+        <h3>一、北向影视是什么：从企业品牌到内容平台</h3>
+        <p>北向影视是一家以原创视频为核心的企业品牌，官方网站承载了作品展示、创作者服务与内容生态运营三类职能。品牌名称中的“北向”取自一种方向感——朝向更冷、更远、更少人抵达的地方，也指向我们做内容时的选择：不做最热闹的题材，而做值得被反复观看的题材。围绕这一定位，北向影视在深度纪录、人物访谈、城市探索、创作幕后与实用教程五个垂直领域持续投入，形成了较为稳定的季度更新节奏。</p>
+        <p>作为视频品牌，我们并不追求单条内容的爆发式流量，而更看重内容是否经得起时间：一支片子在发布三个月后仍然有人收藏、有人留言说“我又看了一遍”，这是北向影视判断精品内容的重要标准。平台对正版与高清有明确要求，所有官方发布内容均经过画面与声音的双重审校；对入驻创作者，我们提供选题评估、素材库支持与发行建议，让专业能力与创作表达能够同时被看见。</p>
+        <div class="kv">
+          <div><b>98.2%</b><small>正片完播满意度</small></div>
+          <div><b>11 个</b><small>长期内容企划</small></div>
+          <div><b>6 年</b><small>持续运营时间</small></div>
+        </div>
+        <h3>二、内容标准：真实、克制与可复用的方法论</h3>
+        <p>北向影视对内容的第一条标准是真实。纪录片不使用摆拍式补镜，访谈不预设结论，城市探索不为了效果虚构路线。第二条标准是克制：能用一个镜头讲清的，不剪三个；能用环境声交代的，不铺满音乐。这种克制让作品在信息密度与观看舒适度之间取得平衡，也让创作者慢慢形成自己的作者性。第三条标准是可复用：每支重点内容都会沉淀为可分享的方法论，例如剪辑台的取舍逻辑、户外拍摄的设备清单、访谈中的提问结构，这些内容以教程与幕后形式发布，构成北向影视内容生态的公共资产。</p>
+        <p>为了保证标准落地，平台实行三级审核：创作者自审、编辑初审与终审发布。初审重点看叙事完整性与画面规范，终审重点看价值导向与版权合规。我们也接受社区监督，任何用户都可以对内容提出反馈，编辑团队会在三个工作日内回应。正是这种稳定流程，让北向影视在创作者中积累了较为扎实的口碑。</p>
+        <h3>三、社区与创作者：让专业的人被专业地对待</h3>
+        <p>北向影视的社区并非泛流量广场，而是围绕具体创作问题组织起来的专业社区。创作者可以发起选题讨论、借用设备、寻找合作剪辑，也可以在“创作灵感”板块获取脚本结构与标题建议。平台每季度举办一次创意挑战赛，鼓励用有限条件完成完整表达，历届入围作品都会获得官方推荐位与发行支持。对新人，我们提供新人榜与导师点评；对成熟创作者，我们提供品牌合作对接与线下放映机会。</p>
+        <p>我们始终认为，视频品牌的竞争力最终来自人。因此北向影视把大量资源投入到创作者服务中：签约作者享有稳定的企划参与机会，入驻作者可以获得流量扶持与版权咨询，普通用户也可以通过投稿入口提交作品。平台坚持用户至上与多元包容，既欢迎专业团队，也欢迎一个人一台相机完成的作品。只要内容足够真诚，就值得被更多人看到。</p>
+        <h3>四、品牌未来：长期主义与可验证的成长</h3>
+        <p>未来三年，北向影视将继续围绕“城市、人物、手艺”三条主线推进年度企划，同时开放更多企业合作场景，为品牌方提供高质量的定制纪录内容。我们不会盲目扩张品类，而是把已有的垂直领域做深：把城市夜行录做成可长期更新的系列，把创作者访谈做成行业观察样本，把教程板块做成真正能解决问题的工具箱。</p>
+        <p>对观众，我们承诺持续提供高清、正版、有信息增量的内容；对创作者，我们承诺规则透明、结算清晰、反馈及时；对合作方，我们承诺以匠心交付每一支片子。北向影视希望成为一个值得信赖的视频品牌，在快速变化的行业里保持自己的方向感，让真实、温暖、有力量的影像继续生长。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 / 动态 / 合作 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">STORY &amp; NEWS · 品牌故事与企业动态</span>
+          <h2>北向影视的<em>品牌故事</em>与最新动态</h2>
+          <p>记录品牌的成长节点，也记录那些支撑我们继续拍下去的小事。</p>
+        </div>
+      </div>
+      <div class="story" style="margin-bottom:30px">
+        <article class="story-card">
+          <span class="no">STORY 01</span>
+          <h3>从一间 12 平米的剪辑房开始</h3>
+          <p>2019 年冬天，三个人、两台电脑和一台二手显示器，完成了北向影视的第一支城市短片。那支片子只有 4 分钟，却定下了后来所有作品的基调。</p>
+        </article>
+        <article class="story-card">
+          <span class="no">STORY 02</span>
+          <h3>我们把设备借给了 37 位新人</h3>
+          <p>设备借用计划启动两年，累计支持 37 位创作者完成首支独立作品。有人因此拿到第一份商业合作，也有人只是拍完了想拍的东西。</p>
+        </article>
+        <article class="story-card">
+          <span class="no">STORY 03</span>
+          <h3>一次没有脚本的放映会</h3>
+          <p>去年秋天，我们在老厂房办了一场露天放映，观众坐在水泥台阶上。没有红毯，没有主持，只有片尾字幕和很久的掌声。</p>
+        </article>
+      </div>
+      <div class="duo">
+        <div class="news">
+          <div class="news-item">
+            <time>2026.11.28</time>
+            <div><h4>「城市夜行录」第二季新增 6 集，12 月 3 日上线</h4><p>官方发布本季完整片单与创作团队名单，同步开放线下放映预约。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026.11.20</time>
+            <div><h4>2026 冬季创作者扶持计划开放报名</h4><p>面向纪实与人物方向，提供选题辅导、设备支持与发行推荐，报名截止 12 月 20 日。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026.11.12</time>
+            <div><h4>北向影视内容标准 3.0 版正式生效</h4><p>新增画面规范与版权说明章节，进一步明确正版素材使用流程。</p></div>
+          </div>
+          <div class="news-item">
+            <time>2026.10.30</time>
+            <div><h4>平台高清播放能力升级完成</h4><p>重点内容默认提供 4K 清晰度选项，移动端加载策略同步优化。</p></div>
+          </div>
+        </div>
+        <div class="partners">
+          <h3>合作品牌与伙伴</h3>
+          <div class="pgrid">
+            <span>城市影像档案馆</span>
+            <span>光影器材实验室</span>
+            <span>南方青年电影节</span>
+            <span>旧铁道文化中心</span>
+            <span>周末放映计划</span>
+            <span>创作者互助联盟</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section id="reviews" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">REVIEWS · 用户口碑</span>
+          <h2>观众眼中的<em>北向影视</em></h2>
+          <p>来自社区的真实短评，评价维度包含内容质量、观看体验与创作者服务。</p>
+        </div>
+      </div>
+      <div class="comment-wrap">
+        <div class="score">
+          <div class="big">4.8</div>
+          <div class="stars">★★★★★</div>
+          <p>综合评分 · 共 3,214 条有效评价</p>
+          <div class="barline">
+            <div><span>内容质量</span><span>4.9</span></div>
+            <div class="bar"><i style="width:98%"></i></div>
+            <div><span>观看体验</span><span>4.8</span></div>
+            <div class="bar"><i style="width:96%"></i></div>
+            <div><span>创作者服务</span><span>4.7</span></div>
+            <div class="bar"><i style="width:94%"></i></div>
+          </div>
+        </div>
+        <div class="comments">
+          <div class="cm">
+            <div class="top"><span class="avatar" style="background:#1b2544">阿</span><b>阿岚</b><small>2 天前</small></div>
+            <p>城市夜行录我是一集一集追的。没有解说硬灌情绪，镜头自己会说话。看完之后我真的去坐了末班地铁。</p>
+            <div class="cmfoot">评论《凌晨三点的城市》</div>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="avatar" style="background:#1d4ed8">木</span><b>木杳</b><small>4 天前</small></div>
+            <p>作为刚入行的剪辑，教程区那支节奏实验真的有用。我照着做了三版，第三版终于明白切点该落在哪。</p>
+            <div class="cmfoot">评论《剪辑干货》</div>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="avatar" style="background:#0f766e">白</span><b>白露未晞</b><small>1 周前</small></div>
+            <p>画面清晰度很稳，投影到大屏看也没糊。比较难得的是每一支片子的声音都做了认真处理。</p>
+            <div class="cmfoot">评论播放体验</div>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="avatar" style="background:#b45309">林</span><b>林间有风</b><small>5 天前</small></div>
+            <p>投稿流程比我预想的简单，编辑给的意见也很具体，不是一句“再改改”就完了。这点很加分。</p>
+            <div class="cmfoot">评论投稿服务</div>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="avatar" style="background:#e11d48">苏</span><b>苏打气泡</b><small>3 天前</small></div>
+            <p>周小满的雨天那支我反复看了四遍，用来做工作日的背景音。节奏舒服，不吵。</p>
+            <div class="cmfoot">评论《雨天不出门》</div>
+          </div>
+          <div class="cm">
+            <div class="top"><span class="avatar" style="background:#334155">陈</span><b>陈默</b><small>2 周前</small></div>
+            <p>希望能多一些幕后技术向内容，比如调色思路和设备清单。整体已经很好，就是这类偏少。</p>
+            <div class="cmfoot">建议反馈</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">FAQ · 帮助中心</span>
+          <h2><em>北向影视</em>常见问题</h2>
+          <p>关于内容观看、投稿入驻与合作联络的高频问答。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>北向影视的内容可以转载或二次使用吗？</summary>
+          <p>官方发布内容版权归北向影视及创作者共同所有。非商业用途转载需保留完整片尾信息并注明来源；商业用途请通过页面底部联系方式提交授权申请，我们会在五个工作日内答复。</p>
+        </details>
+        <details>
+          <summary>投稿作品有什么具体要求？</summary>
+          <p>优先接收纪实、访谈、城市探索与创作幕后方向，单支时长 3 分钟以上，分辨率不低于 1080p，需使用正版音乐与素材。投稿时请附上创作说明与素材来源清单。</p>
+        </details>
+        <details>
+          <summary>新人创作者能获得哪些支持？</summary>
+          <p>新人可申请设备借用、选题辅导与剪辑点评三项支持，季度名额有限。通过初审的作品会进入新人榜，并有机会获得官方推荐位与线下放映机会。</p>
+        </details>
+        <details>
+          <summary>高清播放需要付费吗？</summary>
+          <p>平台基础内容与高清清晰度均可免费观看。部分年度企划的完整版与幕后素材包面向会员开放，具体以内容页说明为准。</p>
+        </details>
+        <details>
+          <summary>如何参加创意挑战赛？</summary>
+          <p>每季度开放一次报名，主题与限制条件在活动页公布。提交作品后由编辑部与社区共同投票，入围作品会获得官方发行支持。</p>
+        </details>
+        <details>
+          <summary>发现版权问题怎么反馈？</summary>
+          <p>请通过页面底部的反馈邮箱提交权利人信息、作品链接与初步权属证明，我们会在三个工作日内核实处理并回复。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section id="submit" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的片子，交给北向影视</h2>
+          <p>无论是一支 3 分钟的短片，还是一个准备拍一年的长片计划，我们都愿意先听你说完。官方入口长期开放，投稿后 7 个工作日内给予反馈。</p>
+        </div>
+        <div class="hero-actions" style="display:flex;flex-direction:column;gap:12px;align-items:stretch">
+          <button class="btn btn-acc" id="submitBtn2">立即投稿</button>
+          <button class="btn btn-ghost" id="contactBtn">联系编辑部</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="color:#fff;margin-bottom:12px">
+          <span class="mark"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z" fill="#f5b301"/></svg></span>
+          <span>北向影视</span>
+        </div>
+        <p>北向影视官方网站 · 原创高清视频内容平台</p>
+        <p>专注城市纪录、人物访谈与创作幕后，为创作者与企业搭建值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#program">专题企划</a></li>
+          <li><a href="#creators">创作者社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#analysis">品牌解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络方式</h4>
+        <p>商务合作：business@beixiang-film.example</p>
+        <p>投稿咨询：creator@beixiang-film.example</p>
+        <p>工作时间：周一至周五 10:00–19:00</p>
+      </div>
+    </div>
+    <div class="fnote">
+      <span>© 2026 北向影视 版权所有 · 持续运营中 · 内容均为原创或已获授权</span>
+      <span>备案号：示例备案 0000000 号 · 官方发布</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    mainNav.classList.toggle('open');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A') mainNav.classList.remove('open');
+  });
+
+  /* 搜索提示 */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var pool = ['城市夜行录','剪辑干货','人物访谈 放映员','城市探索 旧铁道','创作幕后 剪台日记','雨天不出门','林向北','沉野','周小满'];
+  searchInput.addEventListener('input', function(){
+    var v = this.value.trim();
+    if(!v){ searchHint.classList.remove('show'); searchHint.innerHTML=''; return; }
+    var hits = pool.filter(function(x){ return x.indexOf(v) > -1; });
+    if(!hits.length){
+      searchHint.innerHTML = '<div>未找到与「<b>'+v.replace(/[<>&]/g,'')+'</b>」相关的内容，试试「城市」或「访谈」</div>';
+    } else {
+      searchHint.innerHTML = hits.slice(0,5).map(function(x){
+        return '<div>'+x.replace(new RegExp(v,'g'),'<b>'+v+'</b>')+'</div>';
+      }).join('');
+    }
+    searchHint.classList.add('show');
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')) searchHint.classList.remove('show');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      toast('已按「' + this.value.trim() + '」为你筛选相关内容');
+      searchHint.classList.remove('show');
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.act.like');
+    if(like){
+      var n = like.querySelector('span');
+      var base = parseInt(like.getAttribute('data-count'),10) || 0;
+      var cur = parseInt(n.textContent,10) || base;
+      if(like.classList.contains('on')){
+        like.classList.remove('on');
+        n.textContent = cur - 1;
+      } else {
+        like.classList.add('on');
+        n.textContent = cur + 1;
+      }
+      return;
+    }
+    var save = e.target.closest('.act.save');
+    if(save){
+      save.classList.toggle('saved');
+      save.textContent = save.classList.contains('saved') ? '★ 已收藏' : '☆ 收藏';
+      toast(save.classList.contains('saved') ? '已收藏，可在个人页查看' : '已取消收藏');
+      return;
+    }
+    var share = e.target.closest('.act.share');
+    if(share){
+      var url = location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给朋友'); }, function(){ toast('分享链接已生成'); });
+      } else {
+        toast('分享链接已生成');
+      }
+      return;
+    }
+    var cmt = e.target.closest('.act.cmt');
+    if(cmt){
+      openModal('评论', '<p style="font-size:13.5px;color:#5b6678">评论区已折叠展示，完整讨论共 12 条。注册用户可参与讨论，文明发言是社区的基本礼仪。</p><p style="font-size:13.5px;color:#5b6678">官方编辑部会在工作日 24 小时内回复重点提问。</p>');
+      return;
+    }
+  });
+
+  /* 标签筛选 */
+  var topicBar = document.getElementById('topicBar');
+  topicBar.addEventListener('click', function(e){
+    var b = e.target.closest('.topic');
+    if(!b) return;
+    topicBar.querySelectorAll('.topic').forEach(function(x){ x.classList.remove('active'); });
+    b.classList.add('active');
+    var t = b.getAttribute('data-topic');
+    var cards = document.querySelectorAll('#videoGrid .vcard');
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = (t === 'all') || (c.getAttribute('data-topic') === t);
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    toast('筛选「' + b.textContent + '」，共 ' + shown + ' 条内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+
+  var submitHTML = '<p>填写以下信息，编辑团队会在 7 个工作日内与你联系。</p>' +
+    '<input type="text" placeholder="你的昵称 / 团队名称" aria-label="昵称">' +
+    '<input type="text" placeholder="作品标题与时长" aria-label="作品信息">' +
+    '<textarea rows="3" placeholder="用三句话介绍这支片子的想法" aria-label="作品介绍"></textarea>' +
+    '<button class="btn btn-acc" id="submitSend" style="width:100%">提交投稿</button>';
+  function bindSubmit(){
+    var b = document.getElementById('submitSend');
+    if(b) b.addEventListener('click', function(){ modal.classList.remove('show'); toast('投稿已提交，请留意邮箱通知'); });
+  }
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('投稿入口', submitHTML); bindSubmit(); });
+  document.getElementById('submitBtn2').addEventListener('click', function(){ openModal('投稿入口', submitHTML); bindSubmit(); });
+  document.getElementById('contactBtn').addEventListener('click', function(){
+    openModal('联系编辑部', '<p>商务合作：business@beixiang-film.example</p><p>投稿咨询：creator@beixiang-film.example</p><p>工作时间：周一至周五 10:00–19:00</p><p style="margin-top:14px"><button class="btn btn-solid" id="copyMail" style="width:100%">复制联系邮箱</button></p>');
+    var cm = document.getElementById('copyMail');
+    if(cm) cm.addEventListener('click', function(){
+      var mail = 'creator@beixiang-film.example';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(mail).then(function(){ toast('邮箱已复制'); }, function(){ toast('邮箱：' + mail); });
+      } else { toast('邮箱：' + mail); }
+    });
+  });
+
+  /* 作者档案 */
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-author]');
+    if(b){
+      openModal('作者档案', '<p style="font-size:13.5px;color:#334155">' + b.getAttribute('data-author') + '</p><p style="font-size:13px;color:#5b6678">北向影视签约/入驻创作者，作品均经平台审核发布。</p>');
+    }
+  });
+})();
+</script>
+</body>
+                </html>
